@@ -1,6 +1,6 @@
 # 5 Faceless YouTube Script Blueprints (Beat-by-Beat Frameworks)
 
-> Grounded directly in [NicheCue](https://facelessyoutubeniches.com/faceless-youtube-script-templates/)'s library of **760 caption-backed outlines across 61 niches**. Every blueprint below pairs a timed beat progression with B-roll visual cues and originality rules for TTS or human voiceover channels.
+> Grounded directly in [NicheCue](https://facelessyoutubeniches.com/faceless-youtube-script-templates/)'s library of **743 caption-backed outlines across 61 niches**. Every blueprint below pairs a timed beat progression with B-roll visual cues and originality rules for TTS or human voiceover channels.
 
 ---
 
@@ -208,7 +208,7 @@ Live reference outlines on NicheCue:
 
 ---
 
-## Browse All 760 Outlines Free (Zero Signup)
+## Browse All 743 Outlines Free (Zero Signup)
 
 - Full script template hub (EN): [https://facelessyoutubeniches.com/faceless-youtube-script-templates/](https://facelessyoutubeniches.com/faceless-youtube-script-templates/)
 - Full script template hub (中文): [https://facelessyoutubeniches.com/zh/faceless-youtube-script-templates/](https://facelessyoutubeniches.com/zh/faceless-youtube-script-templates/)

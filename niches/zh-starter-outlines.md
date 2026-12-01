@@ -1,6 +1,6 @@
 # 中文无露脸 YouTube 精选即拍脚本大纲（8 套真实范例）
 
-> 本文全部样本直接提取自免费免登录的 [**NicheCue 中文库**](https://facelessyoutubeniches.com/zh/)（`data/niches.zh.json`，全库共 **61 个类目、760 套即拍大纲、939 个选题**，核验日期 `2026-11-26`）。以下精选 **8 套结构完整、覆盖 5 类骨架与低竞争赛道** 的中文分拍大纲，所有参考片均标明 YouTube 视频 ID 与人工字幕时间戳，供中文创作者直接套用骨架并撰写原创口播。
+> 本文全部样本直接提取自免费免登录的 [**NicheCue 中文库**](https://facelessyoutubeniches.com/zh/)（`data/niches.zh.json`，全库共 **61 个类目、743 套即拍大纲、922 个选题**，核验日期 `2026-12-01`）。以下精选 **8 套结构完整、覆盖 5 类骨架与低竞争赛道** 的中文分拍大纲，所有参考片均标明 YouTube 视频 ID 与人工字幕时间戳，供中文创作者直接套用骨架并撰写原创口播。
 
 ---
 
@@ -141,7 +141,7 @@
 
 ---
 
-## 查看全部 61 个类目与 760 套免费大纲
+## 查看全部 61 个类目与 743 套免费大纲
 
 - 中文首页：[https://facelessyoutubeniches.com/zh/](https://facelessyoutubeniches.com/zh/)
 - 10 个低竞争赛道全表：[https://facelessyoutubeniches.com/zh/low-competition-faceless-youtube-niches/](https://facelessyoutubeniches.com/zh/low-competition-faceless-youtube-niches/)

@@ -1,6 +1,6 @@
 # 10 Low & Low–Medium Competition Faceless YouTube Niches
 
-> Extracted directly from [NicheCue](https://facelessyoutubeniches.com/low-competition-faceless-youtube-niches/) (`data/niches.json`, verified `2026-11-26`). Out of **61 total niches** (`760` ready outlines, `939` total topics), exactly **10 lanes** carry an editorial competition tier of **`low` (7 niches, 111 ready outlines / 151 topics)** or **`low-medium` (3 niches, 55 ready outlines / 67 topics)** — totaling **166 ready-to-shoot outlines (218 topics)**.
+> Extracted directly from [NicheCue](https://facelessyoutubeniches.com/low-competition-faceless-youtube-niches/) (`data/niches.json`, verified `2026-12-01`). Out of **61 total niches** (`743` ready outlines, `922` total topics), exactly **10 lanes** carry an editorial competition tier of **`low` (7 niches, 109 ready outlines / 149 topics)** or **`low-medium` (3 niches, 54 ready outlines / 66 topics)** — totaling **163 ready-to-shoot outlines (215 topics)**.
 >
 > **Methodology note**: Competition tiers reflect editorial channel density and format consistency—never fabricated YouTube API metrics, invented RPM ranges, or fake Keyword Planner search volumes. Always spot-check live YouTube search results before committing a full series.
 
@@ -15,17 +15,17 @@
 | 3 | Forgotten inventions | History & Mystery | Low | 20 / 23 | Stock or AI B-roll friendly; TTS with original script | [View niche](https://facelessyoutubeniches.com/n/forgotten-inventions/) |
 | 4 | Cooking science (no faces) | Lifestyle & Home | Low | 17 / 22 | Stock or AI B-roll friendly; TTS with original script | [View niche](https://facelessyoutubeniches.com/n/cooking-science-no-faces/) |
 | 5 | Quiet luxury and watch culture | Lifestyle & Home | Low | 10 / 20 | Stock or AI B-roll friendly; TTS with original script | [View niche](https://facelessyoutubeniches.com/n/quiet-luxury-and-watch-culture/) |
-| 6 | Rail and transit journeys | Places & Travel | Low | 20 / 23 | Stock or AI B-roll friendly; TTS with original script | [View niche](https://facelessyoutubeniches.com/n/rail-and-transit-journeys/) |
-| 7 | Museum object stories | History & Mystery | Low | 15 / 21 | Stock or AI B-roll friendly; TTS with original script | [View niche](https://facelessyoutubeniches.com/n/museum-object-stories/) |
+| 6 | Rail and transit journeys | Places & Travel | Low | 21 / 24 | Stock or AI B-roll friendly; TTS with original script | [View niche](https://facelessyoutubeniches.com/n/rail-and-transit-journeys/) |
+| 7 | Museum object stories | History & Mystery | Low | 12 / 18 | Stock or AI B-roll friendly; TTS with original script | [View niche](https://facelessyoutubeniches.com/n/museum-object-stories/) |
 | 8 | Personal finance basics | Money & Work | Low–medium | 17 / 22 | Stock or AI B-roll friendly; TTS with original script | [View niche](https://facelessyoutubeniches.com/n/personal-finance-basics/) |
 | 9 | Supply chain journeys | Money & Work | Low–medium | 18 / 22 | Stock or AI B-roll friendly; TTS with original script | [View niche](https://facelessyoutubeniches.com/n/supply-chain-journeys/) |
-| 10 | Architecture styles explained | History & Mystery | Low–medium | 20 / 23 | Stock or AI B-roll friendly; TTS with original script | [View niche](https://facelessyoutubeniches.com/n/architecture-styles-explained/) |
+| 10 | Architecture styles explained | History & Mystery | Low–medium | 19 / 22 | Stock or AI B-roll friendly; TTS with original script | [View niche](https://facelessyoutubeniches.com/n/architecture-styles-explained/) |
 
 ---
 
 ## Detailed Lane Breakdowns & Sample Ready Outlines
 
-### Part A — 7 Low Competition Niches (`111` Ready Outlines / `151` Topics)
+### Part A — 7 Low Competition Niches (`109` Ready Outlines / `149` Topics)
 
 Editorial note from `data/niches.json`: *"Fewer channels with consistent formats; room for a clear series identity. Verify demand yourself before committing. (Editorial judgement, not a YouTube metric.)"*
 
@@ -74,7 +74,7 @@ Editorial note from `data/niches.json`: *"Fewer channels with consistent formats
   - [Watch movement grades: quartz accuracy vs mechanical romance](https://facelessyoutubeniches.com/n/quiet-luxury-and-watch-culture/movement-grades-explained/)
   - [Bracelet vs strap: service cost hiding in the wrist feel](https://facelessyoutubeniches.com/n/quiet-luxury-and-watch-culture/bracelet-vs-strap-cost/)
 
-#### 6. Rail and transit journeys (`20` ready / `23` total)
+#### 6. Rail and transit journeys (`21` ready / `24` total)
 - **Category**: Places & Travel
 - **B-Roll & Voiceover Fit**: Stock or AI B-roll friendly; narration via TTS with an original script. High-speed rail stock footage, route maps, timetable graphics, and corridor capacity diagrams hold strong visual variety.
 - **Canonical Page**: [https://facelessyoutubeniches.com/n/rail-and-transit-journeys/](https://facelessyoutubeniches.com/n/rail-and-transit-journeys/)
@@ -83,7 +83,7 @@ Editorial note from `data/niches.json`: *"Fewer channels with consistent formats
   - [Rail tech history: horsepower myth -> steam -> modern mega projects](https://facelessyoutubeniches.com/n/rail-and-transit-journeys/rail-tech-history-horsepower-myth-steam-modern-m/)
   - [Kid-friendly machine explainer: how steam / traction works](https://facelessyoutubeniches.com/n/rail-and-transit-journeys/kid-friendly-machine-explainer-how-steam-tractio/)
 
-#### 7. Museum object stories (`15` ready / `21` total)
+#### 7. Museum object stories (`12` ready / `18` total)
 - **Category**: History & Mystery
 - **B-Roll & Voiceover Fit**: Stock or AI B-roll friendly; narration via TTS with an original script. Open-access museum photography (CC0/public domain), provenance maps, and "known / guessed / missing" evidence boards work cleanly without filming on location.
 - **Canonical Page**: [https://facelessyoutubeniches.com/n/museum-object-stories/](https://facelessyoutubeniches.com/n/museum-object-stories/)
@@ -94,7 +94,7 @@ Editorial note from `data/niches.json`: *"Fewer channels with consistent formats
 
 ---
 
-### Part B — 3 Low–Medium Competition Niches (`55` Ready Outlines / `67` Topics)
+### Part B — 3 Low–Medium Competition Niches (`54` Ready Outlines / `66` Topics)
 
 Editorial note from `data/niches.json`: *"Some established channels, but many cover it shallowly. A narrow sub-lane can still stand out. (Editorial judgement, not a YouTube metric.)"*
 
@@ -116,7 +116,7 @@ Editorial note from `data/niches.json`: *"Some established channels, but many co
   - [Cost stack of a $20 product — dollars on screen](https://facelessyoutubeniches.com/n/supply-chain-journeys/cost-stack-of-a-20-product-dollars-on-screen/)
   - [Just-in-Time vs warehouse: tradeoffs without buzzword fog](https://facelessyoutubeniches.com/n/supply-chain-journeys/just-in-time-vs-warehouse-tradeoffs-without-buzz/)
 
-#### 10. Architecture styles explained (`20` ready / `23` total)
+#### 10. Architecture styles explained (`19` ready / `22` total)
 - **Category**: History & Mystery
 - **B-Roll & Voiceover Fit**: Stock or AI B-roll friendly; narration via TTS with an original script. Street-view facade callouts, structural material overlays (wood, brick, steel, glass), and era comparison cards work cleanly without showing a presenter.
 - **Canonical Page**: [https://facelessyoutubeniches.com/n/architecture-styles-explained/](https://facelessyoutubeniches.com/n/architecture-styles-explained/)
