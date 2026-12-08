@@ -13,6 +13,7 @@
 | [`templates/5-faceless-script-blueprints.md`](templates/5-faceless-script-blueprints.md) | EN | 5 copy-paste beat-by-beat script skeletons (Documentary, Business Case Study, Historical Mystery, Science/Engineering, Myth-Flip) with `0:00` hook windows and 8–12s B-roll cues | [Script Templates Hub](https://facelessyoutubeniches.com/faceless-youtube-script-templates/) · [中文模板页](https://facelessyoutubeniches.com/zh/faceless-youtube-script-templates/) |
 | [`templates/youtube-inauthentic-content-checklist.md`](templates/youtube-inauthentic-content-checklist.md) | EN / 中文 | 5-point YPP pre-publish checklist aligned with YouTube's July 15, 2025 "inauthentic content" policy rename | [Policy Guide (EN)](https://facelessyoutubeniches.com/niches/youtube-inauthentic-content-policy) · [政策指南 (中文)](https://facelessyoutubeniches.com/niches/youtube-inauthentic-content-policy-zh) |
 | [`niches/low-competition-niches.md`](niches/low-competition-niches.md) | EN | All **10 editorial low & low–medium competition niches** (`7` low + `3` low–medium = `163` ready outlines / `215` topics) with B-roll fit & sample topics | [Low-Competition Niches](https://facelessyoutubeniches.com/low-competition-faceless-youtube-niches/) · [低竞争类目全表](https://facelessyoutubeniches.com/zh/low-competition-faceless-youtube-niches/) |
+| [`niches/ancient-civilizations-subniches.md`](niches/ancient-civilizations-subniches.md) | EN / 中文 | Forgotten ancient engineering & infrastructure angles (Nok Culture, Garamantes *foggara*, Nabataean waterworks, Indus Valley drains, canal locks & standard gauge) + bilingual 5-beat cadence | [Ancient Civilizations](https://facelessyoutubeniches.com/n/ancient-civilizations/) · [古文明中文库](https://facelessyoutubeniches.com/zh/n/ancient-civilizations/) |
 | [`niches/science-engineering-topics.md`](niches/science-engineering-topics.md) | EN / 中文 | 10 high-retention science & engineering mechanism topics (variable-gauge trains, Golden Gate Bridge, Fresnel lens, braided rivers, etc.) with B-roll diagram recipes | [All 61 Niches](https://facelessyoutubeniches.com/n/) · [中文全部类目](https://facelessyoutubeniches.com/zh/n/) |
 | [`niches/zh-starter-outlines.md`](niches/zh-starter-outlines.md) | 中文 | 8 套精选中文即拍型脚本大纲（含真实参考视频 ID、时间戳事实与原创化防搬运清单） | [NicheCue 中文首页](https://facelessyoutubeniches.com/zh/) · [中文交互选题库](https://facelessyoutubeniches.com/tool-zh) |
 | Full Web Library (No Login) | EN / 中文 / ES / PT-BR | Filter all 61 niches, 743 ready outlines, and 922 topic ideas by category, competition tier, and B-roll fit | [facelessyoutubeniches.com](https://facelessyoutubeniches.com/) · [Beginner Guide](https://facelessyoutubeniches.com/faceless-youtube-niches-for-beginners/) |
@@ -30,7 +31,9 @@ Most faceless YouTube creators stall at two points:
 
 This repository packages the open Markdown blueprints, YPP safety checklist, and verified datasets extracted directly from NicheCue's production data files (`data/niches.json` and `data/niches.zh.json` on [facelessyoutubeniches.com](https://facelessyoutubeniches.com/)).
 
-### Library Snapshot (Verified 2026-12-01)
+### Library Snapshot (Verified 2026-12-08)
+
+> **Editorial Heuristic Disclosure:** Competition classifications (`low`, `low-medium`, `medium`, `high`) are **editorial heuristics** reflecting channel crowding and visual-sourcing friction — not independently measured YouTube API search volumes or RPM data. Verify live demand in YouTube Search before batching episodes.
 
 | Metric | Verified Count | Scope Note |
 |---|---:|---|
@@ -85,6 +88,7 @@ Every outline in this repo and on [NicheCue](https://facelessyoutubeniches.com/)
 │   ├── 5-faceless-script-blueprints.md
 │   └── youtube-inauthentic-content-checklist.md
 └── niches/
+    ├── ancient-civilizations-subniches.md
     ├── low-competition-niches.md
     ├── science-engineering-topics.md
     └── zh-starter-outlines.md
